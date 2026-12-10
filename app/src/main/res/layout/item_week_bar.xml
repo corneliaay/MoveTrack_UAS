@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="bottom"
+    android:orientation="horizontal"
+    android:weightSum="7">
+
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="35dp"/><TextView style="@style/WeekDay" android:text="@string/day_monday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="58dp" android:background="@color/pink"/><TextView style="@style/WeekDay" android:text="@string/day_tuesday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="45dp"/><TextView style="@style/WeekDay" android:text="@string/day_wednesday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="78dp" android:background="@color/pink"/><TextView style="@style/WeekDay" android:text="@string/day_thursday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="52dp"/><TextView style="@style/WeekDay" android:text="@string/day_friday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="65dp" android:background="@color/pink"/><TextView style="@style/WeekDay" android:text="@string/day_saturday"/></LinearLayout>
+    <LinearLayout style="@style/WeekBarColumn"><View style="@style/WeekBar" android:layout_height="25dp"/><TextView style="@style/WeekDay" android:text="@string/day_sunday"/></LinearLayout>
+</LinearLayout>

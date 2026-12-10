@@ -1,0 +1,14 @@
+<resources>
+    <color name="purple_primary">#7652D6</color>
+    <color name="purple_dark">#5635B2</color>
+    <color name="purple_bar">#9A72EE</color>
+    <color name="lavender_bg">#F6F2FF</color>
+    <color name="ink">#29243A</color>
+    <color name="muted">#898397</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pink">#F28BD7</color>
+    <color name="mint">#67CDBB</color>
+    <color name="blue">#70BCEB</color>
+    <color name="orange">#F2B56E</color>
+    <color name="line">#EEEAF5</color>
+</resources>
